@@ -1,0 +1,12 @@
+
+2. API (Next.js)
+
+Create a simple GET API route in Next.js that returns a list of student details in JSON format.
+Your API should:
+
+Be created inside the 
+/api directory.
+
+Return an array of at least five student objects (each containing an id, name, and course).
+
+When accessed in the browser (e.g., http://localhost:3000/api/students), it should display the student data in JSON format.

@@ -1,0 +1,10 @@
+1. Routing  (Next.js)
+
+Create a Next.js application that demonstrates static and dynamic routing.
+Your application should include:
+
+A homepage that lists multiple items (for example, articles or products).
+
+When an item is clicked, it should navigate to a dynamic route page displaying detailed information about that specific item.
+
+Include at least one additional static page (for example, “About” or “Contact”) with proper navigation links between all pages.
